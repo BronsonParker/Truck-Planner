@@ -10,7 +10,7 @@ async function getForecast () {
     console.log("Asking for: ", url);
 
     const response = await fetch (url);
-    const data = await response.jason();
+    const data = await response.json();
     console.log(data);
 }
 
